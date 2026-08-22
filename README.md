@@ -2,7 +2,7 @@
 
 A Headlamp plugin that surfaces Velero **Backup** custom resources as first-class list and detail views, colour-coded by real backup phase — built as a POC for the LFX Mentorship 2026 Term 3 project [**CNCF · Headlamp: Velero Backup Management Plugin**](https://github.com/kubernetes-sigs/headlamp) (mentors [@illume](https://github.com/illume) and [@ashu8912](https://github.com/ashu8912)).
 
-**Target repo:** [`kubernetes-sigs/headlamp`](https://github.com/kubernetes-sigs/headlamp) / [`headlamp-k8s/plugins`](https://github.com/headlamp-k8s/plugins) · **Prior standing:** merged PR [#5558](https://github.com/kubernetes-sigs/headlamp/pull/5558) in `kubernetes-sigs/headlamp`
+**Target repo:** [`kubernetes-sigs/headlamp`](https://github.com/kubernetes-sigs/headlamp) / [`headlamp-k8s/plugins`](https://github.com/headlamp-k8s/plugins) · **Prior standing:** merged PR [#5558](https://github.com/kubernetes-sigs/headlamp/pull/5558) in `kubernetes-sigs/headlamp`, plus open PR [#1206](https://github.com/headlamp-k8s/plugins/pull/1206) in `headlamp-k8s/plugins`
 
 ---
 
@@ -120,6 +120,7 @@ Stated plainly.
 Prior upstream work in these communities:
 
 - **Headlamp [#5558](https://github.com/kubernetes-sigs/headlamp/pull/5558)** — merged
+- **headlamp-k8s/plugins [#1206](https://github.com/headlamp-k8s/plugins/pull/1206)** — open, install-detection fix across the cert-manager, keda and volcano plugins
 - **Kubeflow SDK [#402](https://github.com/kubeflow/sdk/pull/402)** — merged
 - **Kubeflow SDK [#401](https://github.com/kubeflow/sdk/pull/401)** — OpenTelemetry instrumentation, open
 
